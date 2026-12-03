@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta
+			name="description"
+			content="Portfolio of Em Lowing, IT professional."
+		/>
+		<title>Em Lowing — IT Portfolio</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<div class="noise" aria-hidden="true"></div>
+
+		<header class="nav-shell">
+			<nav class="nav container" aria-label="Main navigation">
+				<a class="brand" href="#top" aria-label="Em Lowing home">
+					<span class="brand-mark">A/</span>
+					<span>Em Lowing</span>
+				</a>
+				<button
+					class="menu-button"
+					type="button"
+					aria-expanded="false"
+					aria-controls="nav-links"
+				>
+					<span></span><span></span>
+					<span class="sr-only">Toggle menu</span>
+				</button>
+				<div class="nav-links" id="nav-links">
+					<a href="#work">Work</a>
+					<a href="#about">About</a>
+					<a href="#contact">Contact</a>
+					<a class="nav-status" href="#contact"
+						><span></span> Available for work</a
+					>
+				</div>
+			</nav>
+		</header>
+
+		<main id="top">
+			<section class="hero container">
+				<div class="hero-copy">
+					<p class="eyebrow"><span>01</span> IT PROFESSIONAL </p>
+					<h1>Building reliable<br /><em>digital infrastructure.</em></h1>
+					<p class="hero-summary">
+						I design, secure, and maintain systems that keep teams productive
+						and businesses moving.
+					</p>
+					<div class="hero-actions">
+						<a class="button button-primary" href="#work"
+							>Explore my work <span>↗</span></a
+						>
+						<a class="text-link" href="#contact"
+							>Let’s connect <span>→</span></a
+						>
+					</div>
+				</div>
+
+				<div class="hero-terminal" aria-label="System status panel">
+					<div class="terminal-bar">
+						<span class="terminal-label">SYSTEM.STATUS</span>
+						<span class="terminal-live"><i></i> ONLINE</span>
+					</div>
+					<div class="terminal-body">
+						<div class="terminal-row">
+							<span>Infrastructure</span><strong>99.98%</strong>
+						</div>
+						<div class="meter"><span style="--value: 99%"></span></div>
+						<div class="terminal-row">
+							<span>Security posture</span><strong>Secure</strong>
+						</div>
+						<div class="meter"><span style="--value: 94%"></span></div>
+						<div class="terminal-row">
+							<span>Response time</span><strong>42ms</strong>
+						</div>
+						<div class="meter"><span style="--value: 88%"></span></div>
+						<div class="terminal-footer">
+							<span>UTC 14:32:08</span>
+							<span>ALL SERVICES OPERATIONAL</span>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="projects container" id="work">
+				<div class="section-heading">
+					<p class="eyebrow"><span>02</span> SELECTED WORK</p>
+					<h2>Projects &amp; solutions</h2>
+					<div class="filter-list" aria-label="Filter projects">
+						<button class="filter active" data-filter="all">All</button>
+						<button class="filter" data-filter="infra">Infrastructure</button>
+						<button class="filter" data-filter="security">Security</button>
+						<button class="filter" data-filter="automation">Automation</button>
+					</div>
+				</div>
+
+				<div class="project-grid">
+					<article class="project-card featured" data-category="infra">
+						<div class="project-meta">
+							<span>01</span><span>INFRASTRUCTURE</span>
+						</div>
+						<div class="project-visual visual-network" aria-hidden="true">
+							<div class="server-stack">
+								<div><i></i><i></i><i></i></div>
+								<div><i></i><i></i><i></i></div>
+								<div><i></i><i></i><i></i></div>
+							</div>
+							<div class="network-line line-a"></div>
+							<div class="network-line line-b"></div>
+							<div class="network-node node-a"></div>
+							<div class="network-node node-b"></div>
+							<div class="network-node node-c"></div>
+						</div>
+						<div class="project-info">
+							<h3>Cloud Migration Platform</h3>
+							<p>
+								Zero-downtime migration of 240+ workloads to a secure hybrid
+								cloud environment.
+							</p>
+							<div class="tags">
+								<span>AWS</span><span>Terraform</span><span>Kubernetes</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="project-card" data-category="security">
+						<div class="project-meta"><span>02</span><span>SECURITY</span></div>
+						<div class="project-visual visual-shield" aria-hidden="true">
+							<div class="radar"><span></span><i></i><b></b></div>
+						</div>
+						<div class="project-info">
+							<h3>Security Operations Center</h3>
+							<p>
+								Unified monitoring and incident response across a distributed
+								enterprise network.
+							</p>
+							<div class="tags">
+								<span>SIEM</span><span>SOAR</span><span>Python</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="project-card" data-category="automation">
+						<div class="project-meta">
+							<span>03</span><span>AUTOMATION</span>
+						</div>
+						<div class="project-visual visual-code" aria-hidden="true">
+							<div class="code-window">
+								<div class="code-dot"></div>
+								<div class="code-dot"></div>
+								<div class="code-dot"></div>
+								<span><i></i> deploy --production</span>
+								<span>✓ infrastructure ready</span>
+								<span>✓ services healthy</span>
+							</div>
+						</div>
+						<div class="project-info">
+							<h3>Deployment Automation</h3>
+							<p>
+								CI/CD pipeline reducing release time from hours to minutes with
+								repeatable deployments.
+							</p>
+							<div class="tags">
+								<span>GitHub Actions</span><span>Docker</span
+								><span>Ansible</span>
+							</div>
+						</div>
+					</article>
+
+					<article class="project-card" data-category="infra">
+						<div class="project-meta">
+							<span>04</span><span>NETWORKING</span>
+						</div>
+						<div class="project-visual visual-network-small" aria-hidden="true">
+							<div class="globe"><span></span><i></i><b></b></div>
+						</div>
+						<div class="project-info">
+							<h3>Global Network Redesign</h3>
+							<p>
+								Resilient SD-WAN architecture connecting 18 locations with
+								centralized management.
+							</p>
+							<div class="tags">
+								<span>Cisco</span><span>SD-WAN</span><span>VPN</span>
+							</div>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<section class="about container" id="about">
+				<p class="eyebrow"><span>03</span> ABOUT</p>
+				<div class="about-grid">
+					<h2>Technology should feel<br /><em>invisible.</em></h2>
+					<div class="about-copy">
+						<p>
+							I’m an IT professional focused on creating dependable systems and
+							secure digital environments. My approach combines rigorous
+							planning, thoughtful architecture, and clear communication.
+						</p>
+						<p>
+							From infrastructure and automation to incident response and team
+							enablement, I turn complex technical challenges into practical
+							solutions.
+						</p>
+						<div class="metrics">
+							<div><strong>8+</strong><span>Years experience</span></div>
+							<div><strong>42</strong><span>Projects delivered</span></div>
+							<div><strong>99.9%</strong><span>Average uptime</span></div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section class="contact container" id="contact">
+				<div>
+					<p class="eyebrow"><span>04</span> CONTACT</p>
+					<h2>Have a challenge?<br /><em>Let’s solve it.</em></h2>
+				</div>
+				<div class="contact-actions">
+					<a class="button button-light" href="mailto:alex@example.com"
+						>alex@example.com <span>↗</span></a
+					>
+					<p>Based in Philadelphia, working globally</p>
+				</div>
+			</section>
+		</main>
+
+		<footer class="footer container">
+			<p>© <span id="year"></span> Em Lowing </p>
+			<div>
+				<a href="#">LinkedIn</a><a href="#">GitHub</a
+				><a href="#top">Back to top ↑</a>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>
